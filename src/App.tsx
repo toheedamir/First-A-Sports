@@ -8,6 +8,13 @@ import {
   loadCustomProducts,
   saveCustomProducts,
 } from './data/catalog';
+import {
+  RouteState,
+  applyClientSeo,
+  buildPath,
+  getSeoMeta,
+  parseRoute,
+} from './lib/seo';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
@@ -16,89 +23,73 @@ import { ProductsPage } from './pages/ProductsPage';
 import { AboutPage } from './pages/AboutPage';
 import { ContactPage } from './pages/ContactPage';
 
-interface RouteState {
-  page: PageRoute;
-  collection: CollectionId | 'all';
-  category: CategoryId | 'all';
+interface AppProps {
+  initialPath?: string;
 }
 
-function parseHash(): RouteState {
-  const raw = window.location.hash.replace(/^#/, '') || '/';
-  const [pathPart, queryPart] = raw.split('?');
-  const params = new URLSearchParams(queryPart || '');
-  const collectionParam = params.get('collection') as CollectionId | null;
-  const categoryParam = params.get('category') as CategoryId | null;
-
-  const validCollections: CollectionId[] = ['sportswear', 'gymwear', 'casual'];
-  const validCategories: CategoryId[] = [
-    'football',
-    'gloves',
-    'jerseys',
-    'gym-equipment',
-    'sports-bags',
-    'shirts',
-    'hoodies',
-    'shorts',
-    'trousers',
-  ];
-
-  const collection: CollectionId | 'all' =
-    collectionParam && validCollections.includes(collectionParam)
-      ? collectionParam
-      : 'all';
-  const category: CategoryId | 'all' =
-    categoryParam && validCategories.includes(categoryParam)
-      ? categoryParam
-      : 'all';
-
-  if (pathPart === '/products') {
-    return { page: 'products', collection, category };
+function getInitialRoute(initialPath?: string): RouteState {
+  if (typeof window === 'undefined') {
+    return parseRoute(initialPath || '/');
   }
-  if (pathPart === '/about') {
-    return { page: 'about', collection: 'all', category: 'all' };
-  }
-  if (pathPart === '/contact') {
-    return { page: 'contact', collection: 'all', category: 'all' };
-  }
-  return { page: 'home', collection: 'all', category: 'all' };
+  return parseRoute(
+    window.location.pathname,
+    window.location.search,
+    window.location.hash
+  );
 }
 
-function buildHash(state: RouteState): string {
-  if (state.page === 'home') return '#/';
-  if (state.page === 'about') return '#/about';
-  if (state.page === 'contact') return '#/contact';
-
-  const params = new URLSearchParams();
-  if (state.collection !== 'all') params.set('collection', state.collection);
-  if (state.category !== 'all') params.set('category', state.category);
-  const qs = params.toString();
-  return qs ? `#/products?${qs}` : '#/products';
-}
-
-export default function App() {
-  const [route, setRoute] = useState<RouteState>(() => parseHash());
+export default function App({ initialPath }: AppProps) {
+  const [route, setRoute] = useState<RouteState>(() => getInitialRoute(initialPath));
   const [customProducts, setCustomProducts] = useState<ProductItem[]>(() =>
     loadCustomProducts()
   );
 
   const allProducts = [...customProducts, ...DEFAULT_PRODUCTS];
 
+  // Upgrade legacy hash URLs (#/products, #/about, #/contact) to clean History API paths
   useEffect(() => {
-    const onHashChange = () => {
-      setRoute(parseHash());
+    const cleanTarget = buildPath(route);
+    if (
+      window.location.hash.startsWith('#/') ||
+      (window.location.search && window.location.pathname === '/products')
+    ) {
+      window.history.replaceState(null, '', cleanTarget);
+    }
+  }, [route]);
+
+  // Synchronize document title, meta tags, canonical link, and JSON-LD on navigation
+  useEffect(() => {
+    const meta = getSeoMeta(route, allProducts);
+    applyClientSeo(meta);
+  }, [route, allProducts.length]);
+
+  useEffect(() => {
+    const onPopState = () => {
+      setRoute(
+        parseRoute(
+          window.location.pathname,
+          window.location.search,
+          window.location.hash
+        )
+      );
       window.scrollTo({ top: 0, behavior: 'auto' });
     };
-    window.addEventListener('hashchange', onHashChange);
-    return () => window.removeEventListener('hashchange', onHashChange);
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
   }, []);
 
   const navigate = (next: RouteState) => {
-    const targetHash = buildHash(next);
+    const targetPath = buildPath(next);
     setRoute(next);
-    if (window.location.hash !== targetHash) {
-      window.location.hash = targetHash;
+    if (
+      typeof window !== 'undefined' &&
+      (window.location.pathname !== targetPath || window.location.search || window.location.hash)
+    ) {
+      window.history.pushState(null, '', targetPath);
     }
-    window.scrollTo({ top: 0, behavior: 'auto' });
+    if (typeof window !== 'undefined') {
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }
   };
 
   const handlePageNav = (page: PageRoute) => {
@@ -141,7 +132,7 @@ export default function App() {
         onOpenCollection={(collection) => handleOpenProducts({ collection })}
       />
 
-      <main className="flex-1 overflow-x-clip">
+      <main id="main-content" className="flex-1 overflow-x-clip">
         <div key={route.page} className="animate-page-enter">
           {route.page === 'home' && (
             <HomePage

@@ -10,6 +10,7 @@ import {
   X,
 } from 'lucide-react';
 import { BRAND, COLLECTIONS, CollectionId, PageRoute } from '../data/catalog';
+import { buildCatalogPath, buildPath, isPlainLeftClick } from '../lib/seo';
 import { WhatsAppIcon } from './WhatsAppIcon';
 
 interface HeaderProps {
@@ -65,6 +66,13 @@ export function Header({
 
   return (
     <>
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[60] focus:px-4 focus:py-2 focus:bg-white focus:text-[#0B0B0B] focus:text-xs focus:font-bold focus:uppercase focus:ring-2 focus:ring-[#0B0B0B]"
+      >
+        Skip to main content
+      </a>
+
       <div className="bg-[#0B0B0B] text-white text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.14em] py-2 px-4 text-center border-b border-white/10">
         <div className="max-w-7xl mx-auto truncate">
           Direct WhatsApp Ordering · Sportswear, Gymwear &amp; Casual Garments
@@ -86,10 +94,12 @@ export function Header({
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 md:h-20 flex items-center justify-between gap-8">
           <a
-            href="#/"
+            href="/"
             onClick={(e) => {
-              e.preventDefault();
-              handleNav('home');
+              if (isPlainLeftClick(e)) {
+                e.preventDefault();
+                handleNav('home');
+              }
             }}
             className="group inline-flex items-center gap-2.5 sm:gap-3 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] hover:scale-[1.02]"
           >
@@ -110,13 +120,17 @@ export function Header({
           >
             {NAV_ITEMS.map((item) => {
               const active = currentPage === item.id;
+              const href = buildPath({ page: item.id, collection: 'all', category: 'all' });
               return (
                 <a
                   key={item.id}
-                  href={item.id === 'home' ? '#/' : `#/${item.id}`}
+                  href={href}
+                  aria-current={active ? 'page' : undefined}
                   onClick={(e) => {
-                    e.preventDefault();
-                    handleNav(item.id);
+                    if (isPlainLeftClick(e)) {
+                      e.preventDefault();
+                      handleNav(item.id);
+                    }
                   }}
                   className={`relative text-xs font-semibold uppercase tracking-[0.12em] whitespace-nowrap shrink-0 pb-1 transition-colors duration-300 drop-shadow-[0_1px_3px_rgba(0,0,0,0.9)] after:content-[''] after:absolute after:left-0 after:bottom-0 after:h-[1.5px] after:w-full after:bg-white after:origin-left after:transition-transform after:duration-300 after:ease-[cubic-bezier(0.22,1,0.36,1)] ${
                     active
@@ -218,13 +232,17 @@ export function Header({
             {NAV_ITEMS.map((item, idx) => {
               const Icon = item.icon;
               const active = currentPage === item.id;
+              const href = buildPath({ page: item.id, collection: 'all', category: 'all' });
               return (
                 <a
                   key={item.id}
-                  href={item.id === 'home' ? '#/' : `#/${item.id}`}
+                  href={href}
+                  aria-current={active ? 'page' : undefined}
                   onClick={(e) => {
-                    e.preventDefault();
-                    handleNav(item.id);
+                    if (isPlainLeftClick(e)) {
+                      e.preventDefault();
+                      handleNav(item.id);
+                    }
                   }}
                   style={{
                     transitionDelay: menuOpen ? `${90 + idx * 55}ms` : '0ms',
@@ -280,14 +298,19 @@ export function Header({
             </p>
             <div className="flex flex-wrap gap-2">
               {COLLECTIONS.map((col) => (
-                <button
+                <a
                   key={col.id}
-                  type="button"
-                  onClick={() => handleCollection(col.id)}
+                  href={buildCatalogPath({ collection: col.id })}
+                  onClick={(e) => {
+                    if (isPlainLeftClick(e)) {
+                      e.preventDefault();
+                      handleCollection(col.id);
+                    }
+                  }}
                   className="px-3.5 py-2 rounded-full text-xs font-medium text-white/80 bg-white/6 hover:bg-white/14 border border-white/10 hover:text-white transition-all duration-300 active:scale-95"
                 >
                   {col.title}
-                </button>
+                </a>
               ))}
             </div>
           </div>

@@ -8,6 +8,7 @@ import {
 } from '../data/catalog';
 import { ProductCard } from '../components/ProductCard';
 import { WhatsAppIcon } from '../components/WhatsAppIcon';
+import { buildCatalogPath, isPlainLeftClick } from '../lib/seo';
 import shirtsBanner from '../assets/images/shirts_banner_firsta_1798644587084.jpg';
 
 interface ProductsPageProps {
@@ -96,7 +97,8 @@ export function ProductsPage({
             <img
               key={activeBanner.image}
               src={activeBanner.image}
-              alt=""
+              alt={`${activeHeading} showcase banner at ${BRAND.name}`}
+              decoding="async"
               className={`animate-image-settle w-full h-full object-cover ${activeBanner.positionClass} ${activeBanner.opacityClass}`}
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#070B14]/88 via-[#070B14]/65 to-[#070B14]/45" />
@@ -145,13 +147,17 @@ export function ProductsPage({
             </div>
           </div>
 
-          <div className="mt-8 flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
-            <button
-              type="button"
-              onClick={() =>
-                onFilterChange({ collection: 'all', category: 'all' })
-              }
-              className={`min-h-[40px] px-4 py-2 text-xs font-bold uppercase tracking-[0.1em] border transition-colors whitespace-nowrap shrink-0 ${
+          <nav aria-label="Filter by collection" className="mt-8 flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+            <a
+              href="/products"
+              aria-current={selectedCollection === 'all' && selectedCategory === 'all' ? 'page' : undefined}
+              onClick={(e) => {
+                if (isPlainLeftClick(e)) {
+                  e.preventDefault();
+                  onFilterChange({ collection: 'all', category: 'all' });
+                }
+              }}
+              className={`min-h-[40px] inline-flex items-center px-4 py-2 text-xs font-bold uppercase tracking-[0.1em] border transition-colors whitespace-nowrap shrink-0 ${
                 selectedCollection === 'all' && selectedCategory === 'all'
                   ? hasBanner
                     ? 'bg-white text-[#0B0B0B] border-white'
@@ -162,17 +168,21 @@ export function ProductsPage({
               }`}
             >
               All Collections
-            </button>
+            </a>
             {COLLECTIONS.map((col) => {
               const active = selectedCollection === col.id;
               return (
-                <button
+                <a
                   key={col.id}
-                  type="button"
-                  onClick={() =>
-                    onFilterChange({ collection: col.id, category: 'all' })
-                  }
-                  className={`min-h-[40px] px-4 py-2 text-xs font-bold uppercase tracking-[0.1em] border transition-colors whitespace-nowrap shrink-0 ${
+                  href={buildCatalogPath({ collection: col.id })}
+                  aria-current={active ? 'page' : undefined}
+                  onClick={(e) => {
+                    if (isPlainLeftClick(e)) {
+                      e.preventDefault();
+                      onFilterChange({ collection: col.id, category: 'all' });
+                    }
+                  }}
+                  className={`min-h-[40px] inline-flex items-center px-4 py-2 text-xs font-bold uppercase tracking-[0.1em] border transition-colors whitespace-nowrap shrink-0 ${
                     active
                       ? hasBanner
                         ? 'bg-white text-[#0B0B0B] border-white'
@@ -183,21 +193,25 @@ export function ProductsPage({
                   }`}
                 >
                   {col.title}
-                </button>
+                </a>
               );
             })}
-          </div>
+          </nav>
 
-          <div className="mt-3 flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1">
-            <button
-              type="button"
-              onClick={() =>
-                onFilterChange({
-                  collection: selectedCollection,
-                  category: 'all',
-                })
-              }
-              className={`min-h-[34px] px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.06em] transition-colors whitespace-nowrap shrink-0 ${
+          <nav aria-label="Filter by category" className="mt-3 flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-1">
+            <a
+              href={buildCatalogPath({ collection: selectedCollection })}
+              aria-current={selectedCategory === 'all' ? 'true' : undefined}
+              onClick={(e) => {
+                if (isPlainLeftClick(e)) {
+                  e.preventDefault();
+                  onFilterChange({
+                    collection: selectedCollection,
+                    category: 'all',
+                  });
+                }
+              }}
+              className={`min-h-[34px] inline-flex items-center px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.06em] transition-colors whitespace-nowrap shrink-0 ${
                 selectedCategory === 'all'
                   ? hasBanner
                     ? 'bg-white text-[#0B0B0B]'
@@ -208,17 +222,21 @@ export function ProductsPage({
               }`}
             >
               All Categories
-            </button>
+            </a>
             {CATEGORIES.map((cat) => {
               const active = selectedCategory === cat.id;
               return (
-                <button
+                <a
                   key={cat.id}
-                  type="button"
-                  onClick={() =>
-                    onFilterChange({ collection: 'all', category: cat.id })
-                  }
-                  className={`min-h-[34px] px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.06em] transition-colors whitespace-nowrap shrink-0 ${
+                  href={buildCatalogPath({ category: cat.id })}
+                  aria-current={active ? 'page' : undefined}
+                  onClick={(e) => {
+                    if (isPlainLeftClick(e)) {
+                      e.preventDefault();
+                      onFilterChange({ collection: 'all', category: cat.id });
+                    }
+                  }}
+                  className={`min-h-[34px] inline-flex items-center px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.06em] transition-colors whitespace-nowrap shrink-0 ${
                     active
                       ? hasBanner
                         ? 'bg-white text-[#0B0B0B]'
@@ -229,10 +247,10 @@ export function ProductsPage({
                   }`}
                 >
                   {cat.label}
-                </button>
+                </a>
               );
             })}
-          </div>
+          </nav>
         </div>
       </section>
 
@@ -262,15 +280,18 @@ export function ProductsPage({
                 Reset the filter to view the full catalog.
               </p>
               <div className="flex flex-col sm:flex-row gap-3 justify-center">
-                <button
-                  type="button"
-                  onClick={() =>
-                    onFilterChange({ collection: 'all', category: 'all' })
-                  }
+                <a
+                  href="/products"
+                  onClick={(e) => {
+                    if (isPlainLeftClick(e)) {
+                      e.preventDefault();
+                      onFilterChange({ collection: 'all', category: 'all' });
+                    }
+                  }}
                   className="min-h-[44px] inline-flex items-center justify-center px-5 py-2.5 text-xs font-bold uppercase tracking-[0.1em] text-white bg-[#0B0B0B] hover:bg-[#262626] transition-colors"
                 >
                   Show All
-                </button>
+                </a>
               </div>
             </div>
           )}

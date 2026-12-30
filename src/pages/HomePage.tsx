@@ -15,6 +15,7 @@ import {
 } from '../data/catalog';
 import { ProductCard } from '../components/ProductCard';
 import { Reveal } from '../components/Reveal';
+import { buildCatalogPath, isPlainLeftClick } from '../lib/seo';
 
 interface HomePageProps {
   products: ProductItem[];
@@ -103,15 +104,15 @@ const PROMO_STRIP: {
   },
 ];
 
-const INSTAGRAM_PREVIEW_IMAGES = [
-  '/src/assets/images/products/hoodie_black.jpg',
-  '/src/assets/images/products/football_kit.jpg',
-  '/src/assets/images/products/gym_gloves.jpg',
-  '/src/assets/images/products/hoodie_grey.jpg',
-  '/src/assets/images/products/tshirt_black.jpg',
-  '/src/assets/images/products/jersey.jpg',
-  '/src/assets/images/products/shirt_stone.jpg',
-  '/src/assets/images/products/football.jpg',
+const INSTAGRAM_PREVIEW_IMAGES: { src: string; alt: string }[] = [
+  { src: '/src/assets/images/products/hoodie_black.jpg', alt: 'Black pullover hoodie by First A Sports' },
+  { src: '/src/assets/images/products/football_kit.jpg', alt: 'Custom football team kit by First A Sports' },
+  { src: '/src/assets/images/products/gym_gloves.jpg', alt: 'Padded gym lifting gloves by First A Sports' },
+  { src: '/src/assets/images/products/hoodie_grey.jpg', alt: 'Grey fleece hoodie by First A Sports' },
+  { src: '/src/assets/images/products/tshirt_black.jpg', alt: 'Black athletic t-shirt by First A Sports' },
+  { src: '/src/assets/images/products/jersey.jpg', alt: 'Sublimated sports jersey by First A Sports' },
+  { src: '/src/assets/images/products/shirt_stone.jpg', alt: 'Stone casual shirt by First A Sports' },
+  { src: '/src/assets/images/products/football.jpg', alt: 'Match football by First A Sports' },
 ];
 
 export function HomePage({
@@ -131,6 +132,8 @@ export function HomePage({
           <img
             src="/assets/aistudio/gg_b9bb3336.jpg"
             alt=""
+            fetchPriority="high"
+            decoding="sync"
             className="animate-image-settle w-full h-full object-cover object-[center_26%] opacity-85"
           />
           {/* Readability scrim keeping headline and buttons crisp while letting the image shine */}
@@ -167,13 +170,18 @@ export function HomePage({
               style={{ animationDelay: '320ms' }}
               className="animate-hero-rise flex flex-wrap items-center gap-3 pt-2"
             >
-              <button
-                type="button"
-                onClick={() => onOpenProducts()}
+              <a
+                href="/products"
+                onClick={(e) => {
+                  if (isPlainLeftClick(e)) {
+                    e.preventDefault();
+                    onOpenProducts();
+                  }
+                }}
                 className="min-h-[46px] inline-flex items-center justify-center px-8 py-3 text-xs font-extrabold uppercase tracking-[0.14em] text-[#0B0B0B] bg-white hover:bg-[#E5E5E5] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg active:translate-y-0 whitespace-nowrap"
               >
                 Shop Now
-              </button>
+              </a>
             </div>
           </div>
         </div>
@@ -182,6 +190,7 @@ export function HomePage({
       {/* Band 2: Clean 4-Column Trust / Highlights Strip */}
       <section className="bg-white border-b border-[#EAEAEA] py-6 sm:py-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="sr-only">Store Highlights</h2>
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-8">
             {TRUST_ITEMS.map((item, idx) => {
               const Icon = item.icon;
@@ -193,9 +202,9 @@ export function HomePage({
                       aria-hidden="true"
                     />
                     <div className="min-w-0">
-                      <h2 className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.08em] text-[#0B0B0B]">
+                      <h3 className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.08em] text-[#0B0B0B]">
                         {item.title}
-                      </h2>
+                      </h3>
                       <p className="text-[11px] sm:text-xs text-[#525252] mt-0.5 leading-snug">
                         {item.text}
                       </p>
@@ -220,15 +229,22 @@ export function HomePage({
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
             {SHOP_BY_CATEGORY_TILES.map((tile, idx) => (
               <Reveal key={tile.label} delayMs={idx * 75}>
-                <button
-                  type="button"
-                  onClick={() => onOpenProducts({ category: tile.category })}
-                  className="group relative w-full aspect-square bg-[#EAEAEA] overflow-hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B0B0B] transition-shadow duration-300 hover:shadow-[0_14px_30px_rgba(0,0,0,0.14)]"
+                <a
+                  href={buildCatalogPath({ category: tile.category })}
+                  onClick={(e) => {
+                    if (isPlainLeftClick(e)) {
+                      e.preventDefault();
+                      onOpenProducts({ category: tile.category });
+                    }
+                  }}
+                  className="group relative block w-full aspect-square bg-[#EAEAEA] overflow-hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B0B0B] transition-shadow duration-300 hover:shadow-[0_14px_30px_rgba(0,0,0,0.14)]"
                 >
                   <div className="absolute inset-0 bg-white p-3">
                     <img
                       src={tile.image}
-                      alt={tile.label}
+                      alt={`${tile.label} collection at ${BRAND.name}`}
+                      loading="lazy"
+                      decoding="async"
                       referrerPolicy="no-referrer"
                       className="w-full h-full object-contain transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-108"
                     />
@@ -245,7 +261,7 @@ export function HomePage({
                       Shop Now
                     </span>
                   </div>
-                </button>
+                </a>
               </Reveal>
             ))}
           </div>
@@ -289,14 +305,19 @@ export function HomePage({
 
               <Reveal delayMs={100}>
                 <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-                  <button
-                    type="button"
-                    onClick={() => onOpenProducts({ collection: collection.id })}
+                  <a
+                    href={buildCatalogPath({ collection: collection.id })}
+                    onClick={(e) => {
+                      if (isPlainLeftClick(e)) {
+                        e.preventDefault();
+                        onOpenProducts({ collection: collection.id });
+                      }
+                    }}
                     className="group min-h-[42px] inline-flex items-center gap-2 px-6 py-2.5 text-xs font-bold uppercase tracking-[0.12em] text-[#0B0B0B] border border-[#0B0B0B] bg-transparent hover:bg-[#0B0B0B] hover:text-white transition-all duration-300"
                   >
                     <span>View All {collection.title}</span>
                     <ArrowRight className="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-1" />
-                  </button>
+                  </a>
                 </div>
               </Reveal>
             </div>
@@ -318,21 +339,26 @@ export function HomePage({
                     <p className="text-xs sm:text-sm text-white/75">
                       {card.subtitle}
                     </p>
-                    <button
-                      type="button"
-                      onClick={() =>
-                        onOpenProducts({ collection: card.collection })
-                      }
-                      className="mt-2 min-h-[38px] px-5 py-2 text-[11px] font-bold uppercase tracking-[0.12em] text-[#0B0B0B] bg-white hover:bg-[#E5E5E5] transition-all duration-300 active:scale-95"
+                    <a
+                      href={buildCatalogPath({ collection: card.collection })}
+                      onClick={(e) => {
+                        if (isPlainLeftClick(e)) {
+                          e.preventDefault();
+                          onOpenProducts({ collection: card.collection });
+                        }
+                      }}
+                      className="mt-2 min-h-[38px] inline-flex items-center justify-center px-5 py-2 text-[11px] font-bold uppercase tracking-[0.12em] text-[#0B0B0B] bg-white hover:bg-[#E5E5E5] transition-all duration-300 active:scale-95"
                     >
                       {card.cta}
-                    </button>
+                    </a>
                   </div>
 
                   <div className="w-[42%] max-w-[155px] aspect-square bg-white p-2 shrink-0 overflow-hidden">
                     <img
                       src={card.image}
-                      alt={card.title}
+                      alt={`${card.title} – ${card.subtitle} at ${BRAND.name}`}
+                      loading="lazy"
+                      decoding="async"
                       referrerPolicy="no-referrer"
                       className="w-full h-full object-contain transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-108"
                     />
@@ -362,18 +388,20 @@ export function HomePage({
           </div>
 
           <div className="flex items-center gap-2 overflow-x-auto no-scrollbar">
-            {INSTAGRAM_PREVIEW_IMAGES.map((src, i) => (
+            {INSTAGRAM_PREVIEW_IMAGES.map((item, i) => (
               <a
-                key={`${src}-${i}`}
+                key={`${item.src}-${i}`}
                 href={BRAND.instagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={`View ${BRAND.name} on Instagram`}
+                aria-label={`View ${item.alt} on Instagram`}
                 className="w-16 h-16 sm:w-18 sm:h-18 bg-white p-1.5 shrink-0 hover:opacity-85 transition-opacity"
               >
                 <img
-                  src={src}
-                  alt=""
+                  src={item.src}
+                  alt={item.alt}
+                  loading="lazy"
+                  decoding="async"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-contain"
                 />

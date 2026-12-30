@@ -1,5 +1,6 @@
 import { Instagram, Mail } from 'lucide-react';
 import { BRAND, PageRoute } from '../data/catalog';
+import { isPlainLeftClick } from '../lib/seo';
 import { WhatsAppIcon } from './WhatsAppIcon';
 
 interface FooterProps {
@@ -14,10 +15,12 @@ export function Footer({ onNavigate }: FooterProps) {
           {/* Brand Summary */}
           <div className="lg:col-span-4 space-y-4">
             <a
-              href="#/"
+              href="/"
               onClick={(e) => {
-                e.preventDefault();
-                onNavigate('home');
+                if (isPlainLeftClick(e)) {
+                  e.preventDefault();
+                  onNavigate('home');
+                }
               }}
               className="inline-flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B0B0B]"
             >
@@ -71,10 +74,12 @@ export function Footer({ onNavigate }: FooterProps) {
             <ul className="space-y-2.5 text-sm text-[#525252]">
               <li>
                 <a
-                  href="#/products"
+                  href="/products"
                   onClick={(e) => {
-                    e.preventDefault();
-                    onNavigate('products');
+                    if (isPlainLeftClick(e)) {
+                      e.preventDefault();
+                      onNavigate('products');
+                    }
                   }}
                   className="hover:text-[#0B0B0B] transition-colors"
                 >
@@ -83,7 +88,7 @@ export function Footer({ onNavigate }: FooterProps) {
               </li>
               <li>
                 <a
-                  href="#/products?collection=sportswear"
+                  href="/products/sportswear"
                   className="hover:text-[#0B0B0B] transition-colors"
                 >
                   Sportswear
@@ -91,7 +96,7 @@ export function Footer({ onNavigate }: FooterProps) {
               </li>
               <li>
                 <a
-                  href="#/products?collection=gymwear"
+                  href="/products/gymwear"
                   className="hover:text-[#0B0B0B] transition-colors"
                 >
                   Gymwear
@@ -99,7 +104,7 @@ export function Footer({ onNavigate }: FooterProps) {
               </li>
               <li>
                 <a
-                  href="#/products?collection=casual"
+                  href="/products/casual"
                   className="hover:text-[#0B0B0B] transition-colors"
                 >
                   Casual Garments
@@ -116,10 +121,12 @@ export function Footer({ onNavigate }: FooterProps) {
             <ul className="space-y-2.5 text-sm text-[#525252]">
               <li>
                 <a
-                  href="#/"
+                  href="/"
                   onClick={(e) => {
-                    e.preventDefault();
-                    onNavigate('home');
+                    if (isPlainLeftClick(e)) {
+                      e.preventDefault();
+                      onNavigate('home');
+                    }
                   }}
                   className="hover:text-[#0B0B0B] transition-colors"
                 >
@@ -128,10 +135,12 @@ export function Footer({ onNavigate }: FooterProps) {
               </li>
               <li>
                 <a
-                  href="#/about"
+                  href="/about"
                   onClick={(e) => {
-                    e.preventDefault();
-                    onNavigate('about');
+                    if (isPlainLeftClick(e)) {
+                      e.preventDefault();
+                      onNavigate('about');
+                    }
                   }}
                   className="hover:text-[#0B0B0B] transition-colors"
                 >
@@ -140,10 +149,12 @@ export function Footer({ onNavigate }: FooterProps) {
               </li>
               <li>
                 <a
-                  href="#/contact"
+                  href="/contact"
                   onClick={(e) => {
-                    e.preventDefault();
-                    onNavigate('contact');
+                    if (isPlainLeftClick(e)) {
+                      e.preventDefault();
+                      onNavigate('contact');
+                    }
                   }}
                   className="hover:text-[#0B0B0B] transition-colors"
                 >

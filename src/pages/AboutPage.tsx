@@ -4,6 +4,7 @@ import { BRAND, PageRoute } from '../data/catalog';
 import { ProductImage } from '../components/ProductImage';
 import { WhatsAppIcon } from '../components/WhatsAppIcon';
 import { Reveal } from '../components/Reveal';
+import { isPlainLeftClick } from '../lib/seo';
 
 interface AboutPageProps {
   onNavigate: (page: PageRoute) => void;
@@ -113,14 +114,19 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
                 Every piece we showcase—from match footballs and team jerseys to heavyweight cotton hoodies and padded lifting gloves—is prepared inside our unit for quality finishing, lasting stitching, and everyday comfort.
               </p>
               <div className="pt-2 flex flex-col sm:flex-row gap-3">
-                <button
-                  type="button"
-                  onClick={() => onNavigate('products')}
+                <a
+                  href="/products"
+                  onClick={(e) => {
+                    if (isPlainLeftClick(e)) {
+                      e.preventDefault();
+                      onNavigate('products');
+                    }
+                  }}
                   className="min-h-[46px] inline-flex items-center justify-center gap-2 px-7 py-3 text-xs font-extrabold uppercase tracking-[0.12em] text-[#0B0B0B] bg-white hover:bg-[#E5E5E5] transition-colors whitespace-nowrap"
                 >
                   <span>Explore Catalog</span>
                   <ArrowRight className="w-4 h-4" />
-                </button>
+                </a>
                 <a
                   href={BRAND.whatsappUrl}
                   target="_blank"

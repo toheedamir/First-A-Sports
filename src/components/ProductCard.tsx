@@ -1,5 +1,5 @@
 import { Trash2 } from 'lucide-react';
-import { ProductItem, getWhatsAppOrderUrl } from '../data/catalog';
+import { BRAND, ProductItem, getWhatsAppOrderUrl } from '../data/catalog';
 import { ProductImage } from './ProductImage';
 import { WhatsAppIcon } from './WhatsAppIcon';
 
@@ -39,7 +39,7 @@ export function ProductCard({
 
         <ProductImage
           src={product.image}
-          alt={`${product.name} — ${product.categoryLabel}`}
+          alt={`${product.name} – ${product.categoryLabel} in ${product.collectionLabel} by ${BRAND.name}`}
           priority={priority}
           containerClassName="aspect-[4/3] w-full"
           className="transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.045]"

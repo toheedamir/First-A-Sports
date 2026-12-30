@@ -42,6 +42,8 @@ export function ProductImage({
         alt={alt}
         referrerPolicy="no-referrer"
         loading={priority ? 'eager' : 'lazy'}
+        decoding={priority ? 'sync' : 'async'}
+        fetchPriority={priority ? 'high' : 'auto'}
         onError={() => setHasError(true)}
         className={`w-full h-full object-contain bg-white ${className}`}
       />

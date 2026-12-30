@@ -1316,6 +1316,7 @@ export const WHY_CHOOSE_ITEMS = [
 ];
 
 export function loadCustomProducts(): ProductItem[] {
+  if (typeof window === 'undefined') return [];
   try {
     const raw = window.localStorage.getItem(CUSTOM_PRODUCTS_STORAGE_KEY);
     if (!raw) return [];
@@ -1327,6 +1328,7 @@ export function loadCustomProducts(): ProductItem[] {
 }
 
 export function saveCustomProducts(items: ProductItem[]): boolean {
+  if (typeof window === 'undefined') return false;
   try {
     window.localStorage.setItem(CUSTOM_PRODUCTS_STORAGE_KEY, JSON.stringify(items));
     return true;
