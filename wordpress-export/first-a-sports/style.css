@@ -1,0 +1,17 @@
+/*
+Theme Name: First A Sports
+Theme URI: https://firstasports.com
+Author: Huzaifa Chand (+923460414535)
+Author URI: https://wa.me/923460414535
+Description: Custom standard WordPress theme for First A Sports — Sportswear, Gymwear & Casual Garments. Features an editable Products catalog (Custom Post Type), Collections & Categories taxonomies, Customizer brand controls, one-click catalog setup, soft glassmorphic mobile sidebar, 2x2 mobile product grid, smooth animations, Making Unit video hero, Google Maps embed, and direct WhatsApp ordering.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: first-a-sports
+Tags: custom-logo, custom-menu, featured-images, full-width-template, portfolio, e-commerce
+*/
+
+/* All layout and animation styles are enqueued via assets/css/theme.css */

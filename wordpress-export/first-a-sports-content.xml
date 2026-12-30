@@ -1,0 +1,2098 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+  xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:wp="http://wordpress.org/export/1.2/"
+>
+<channel>
+  <title>First A Sports</title>
+  <description>First A Sports — Sportswear, Gymwear &amp; Casual Garments</description>
+  <language>en-US</language>
+  <wp:wxr_version>1.2</wp:wxr_version>
+  <wp:author><wp:author_id>1</wp:author_id><wp:author_login>admin</wp:author_login><wp:author_email>firstasports@gmail.com</wp:author_email><wp:author_display_name><![CDATA[Abubaker Khalid]]></wp:author_display_name></wp:author>
+  <wp:term><wp:term_id>1</wp:term_id><wp:term_taxonomy>fas_collection</wp:term_taxonomy><wp:term_slug>sportswear</wp:term_slug><wp:term_name><![CDATA[Sportswear]]></wp:term_name><wp:term_description><![CDATA[Match-grade footballs, breathable team kits, jerseys, and athletic match shorts built for serious play.]]></wp:term_description></wp:term>
+  <wp:term><wp:term_id>2</wp:term_id><wp:term_taxonomy>fas_collection</wp:term_taxonomy><wp:term_slug>gymwear</wp:term_slug><wp:term_name><![CDATA[Gymwear]]></wp:term_name><wp:term_description><![CDATA[Tapered training trousers, flexible workout shorts, padded lifting gloves, gym equipment, and carry bags.]]></wp:term_description></wp:term>
+  <wp:term><wp:term_id>3</wp:term_id><wp:term_taxonomy>fas_collection</wp:term_taxonomy><wp:term_slug>casual</wp:term_slug><wp:term_name><![CDATA[Casual Garments]]></wp:term_name><wp:term_description><![CDATA[Everyday heavyweight hoodies, crisp shirts, clean crewneck tees, and relaxed fleece shorts.]]></wp:term_description></wp:term>
+  <wp:term><wp:term_id>4</wp:term_id><wp:term_taxonomy>fas_category</wp:term_taxonomy><wp:term_slug>football</wp:term_slug><wp:term_name><![CDATA[Football]]></wp:term_name><wp:term_description><![CDATA[Hand-stitched match balls and complete pitch kits.]]></wp:term_description></wp:term>
+  <wp:term><wp:term_id>5</wp:term_id><wp:term_taxonomy>fas_category</wp:term_taxonomy><wp:term_slug>jerseys</wp:term_slug><wp:term_name><![CDATA[Jerseys]]></wp:term_name><wp:term_description><![CDATA[Breathable athletic shirts and team football kits.]]></wp:term_description></wp:term>
+  <wp:term><wp:term_id>6</wp:term_id><wp:term_taxonomy>fas_category</wp:term_taxonomy><wp:term_slug>gloves</wp:term_slug><wp:term_name><![CDATA[Gloves]]></wp:term_name><wp:term_description><![CDATA[Padded gym lifting and wrist-support gloves.]]></wp:term_description></wp:term>
+  <wp:term><wp:term_id>7</wp:term_id><wp:term_taxonomy>fas_category</wp:term_taxonomy><wp:term_slug>gym-equipment</wp:term_slug><wp:term_name><![CDATA[Gym Equipment]]></wp:term_name><wp:term_description><![CDATA[Compact hex dumbbells, jump ropes, and home gear.]]></wp:term_description></wp:term>
+  <wp:term><wp:term_id>8</wp:term_id><wp:term_taxonomy>fas_category</wp:term_taxonomy><wp:term_slug>sports-bags</wp:term_slug><wp:term_name><![CDATA[Sports Bags]]></wp:term_name><wp:term_description><![CDATA[Structured duffel bags for gym sessions and travel.]]></wp:term_description></wp:term>
+  <wp:term><wp:term_id>9</wp:term_id><wp:term_taxonomy>fas_category</wp:term_taxonomy><wp:term_slug>hoodies</wp:term_slug><wp:term_name><![CDATA[Hoodies]]></wp:term_name><wp:term_description><![CDATA[Heavyweight cotton fleece and technical zip hoodies.]]></wp:term_description></wp:term>
+  <wp:term><wp:term_id>10</wp:term_id><wp:term_taxonomy>fas_category</wp:term_taxonomy><wp:term_slug>shirts</wp:term_slug><wp:term_name><![CDATA[Shirts]]></wp:term_name><wp:term_description><![CDATA[Tailored casual button shirts and solid crewneck tees.]]></wp:term_description></wp:term>
+  <wp:term><wp:term_id>11</wp:term_id><wp:term_taxonomy>fas_category</wp:term_taxonomy><wp:term_slug>shorts</wp:term_slug><wp:term_name><![CDATA[Shorts]]></wp:term_name><wp:term_description><![CDATA[Training, match, and relaxed everyday fleece shorts.]]></wp:term_description></wp:term>
+  <wp:term><wp:term_id>12</wp:term_id><wp:term_taxonomy>fas_category</wp:term_taxonomy><wp:term_slug>trousers</wp:term_slug><wp:term_name><![CDATA[Trousers]]></wp:term_name><wp:term_description><![CDATA[Tapered athletic joggers and stretch training trousers.]]></wp:term_description></wp:term>
+  <item>
+    <title><![CDATA[Home]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[First A Sports Home Page.]]></content:encoded>
+    <wp:post_id>10</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>home</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>page</wp:post_type>
+    <wp:postmeta><wp:meta_key>_wp_page_template</wp:meta_key><wp:meta_value><![CDATA[front-page.php]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Shop]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Explore our collection of sportswear, gymwear, and casual fashion garments. Order directly on WhatsApp.]]></content:encoded>
+    <wp:post_id>11</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>products</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>1</wp:menu_order>
+    <wp:post_type>page</wp:post_type>
+    <wp:postmeta><wp:meta_key>_wp_page_template</wp:meta_key><wp:meta_value><![CDATA[page-products.php]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[About Us]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Learn about First A Sports and our Sialkot manufacturing unit.]]></content:encoded>
+    <wp:post_id>12</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>about</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>2</wp:menu_order>
+    <wp:post_type>page</wp:post_type>
+    <wp:postmeta><wp:meta_key>_wp_page_template</wp:meta_key><wp:meta_value><![CDATA[page-about.php]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Contact]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Contact First A Sports on WhatsApp, email, Instagram, or visit us in Sialkot, Pakistan.]]></content:encoded>
+    <wp:post_id>13</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>contact</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>3</wp:menu_order>
+    <wp:post_type>page</wp:post_type>
+    <wp:postmeta><wp:meta_key>_wp_page_template</wp:meta_key><wp:meta_value><![CDATA[page-contact.php]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Classic Match Football]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Traditional panel construction for true flight and grip.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Traditional panel construction for true flight and grip.]]></excerpt:encoded>
+    <wp:post_id>14</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>match-football-classic</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="sportswear"><![CDATA[Sportswear]]></category>
+    <category domain="fas_category" nicename="football"><![CDATA[Football]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Traditional panel construction for true flight and grip.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[football.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Complete Football Kit]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Matched black and crimson breathable jersey with team shorts.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Matched black and crimson breathable jersey with team shorts.]]></excerpt:encoded>
+    <wp:post_id>15</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>pro-football-kit</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>1</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="sportswear"><![CDATA[Sportswear]]></category>
+    <category domain="fas_category" nicename="jerseys"><![CDATA[Jerseys]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Matched black and crimson breathable jersey with team shorts.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[football_kit.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Match Performance Jersey]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Lightweight moisture-wicking cut for clubs and training.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Lightweight moisture-wicking cut for clubs and training.]]></excerpt:encoded>
+    <wp:post_id>16</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>team-match-jersey</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>2</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="sportswear"><![CDATA[Sportswear]]></category>
+    <category domain="fas_category" nicename="jerseys"><![CDATA[Jerseys]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Lightweight moisture-wicking cut for clubs and training.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[jersey.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Match Football Shorts]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Quick-dry athletic fabric with contrast side stripe detailing.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Quick-dry athletic fabric with contrast side stripe detailing.]]></excerpt:encoded>
+    <wp:post_id>17</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>match-football-shorts</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>3</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="sportswear"><![CDATA[Sportswear]]></category>
+    <category domain="fas_category" nicename="shorts"><![CDATA[Shorts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Quick-dry athletic fabric with contrast side stripe detailing.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[football_shorts.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Teal Sports Performance Shirt]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Black and teal gradient long-sleeve performance top for training and matches.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Black and teal gradient long-sleeve performance top for training and matches.]]></excerpt:encoded>
+    <wp:post_id>18</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>teal-performance-longsleeve</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>4</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="sportswear"><![CDATA[Sportswear]]></category>
+    <category domain="fas_category" nicename="jerseys"><![CDATA[Jerseys]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Black and teal gradient long-sleeve performance top for training and matches.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[sports_t-shirt_design_6de30a07.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Ombre Long-Sleeve Sports Shirt]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Fade-dyed black to white athletic shirt with reflective shoulder accents.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Fade-dyed black to white athletic shirt with reflective shoulder accents.]]></excerpt:encoded>
+    <wp:post_id>19</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>ombre-training-longsleeve</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>5</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="sportswear"><![CDATA[Sportswear]]></category>
+    <category domain="fas_category" nicename="jerseys"><![CDATA[Jerseys]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Fade-dyed black to white athletic shirt with reflective shoulder accents.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Stay_comfortable_and_confident_during_every__83308e07.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[FC Bayern White Collared Jersey]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Classic white collared football shirt finished with navy and red sleeve trim.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Classic white collared football shirt finished with navy and red sleeve trim.]]></excerpt:encoded>
+    <wp:post_id>20</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>bayern-white-collared-jersey</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>6</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="sportswear"><![CDATA[Sportswear]]></category>
+    <category domain="fas_category" nicename="jerseys"><![CDATA[Jerseys]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Classic white collared football shirt finished with navy and red sleeve trim.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[adidas_Unisex_Kids_Germany_26_Home_Replica_Jersey__6fda0525.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Royal Blue Pro Soccer Jersey]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Breathable geometric-mesh royal and aqua football shirt with lime seam piping.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Breathable geometric-mesh royal and aqua football shirt with lime seam piping.]]></excerpt:encoded>
+    <wp:post_id>21</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>royal-blue-pro-soccer-jersey</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>7</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="sportswear"><![CDATA[Sportswear]]></category>
+    <category domain="fas_category" nicename="jerseys"><![CDATA[Jerseys]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Breathable geometric-mesh royal and aqua football shirt with lime seam piping.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Amazon_com__Arcarius_Men_s_Pro_Soccer_Jersey____13440e3b.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[F.C.B. Cream & Navy Retro Jersey]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Ivory V-neck football jersey with navy side panels and subtle tonal crest print.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Ivory V-neck football jersey with navy side panels and subtle tonal crest print.]]></excerpt:encoded>
+    <wp:post_id>22</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>fcb-cream-navy-retro-jersey</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>8</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="sportswear"><![CDATA[Sportswear]]></category>
+    <category domain="fas_category" nicename="jerseys"><![CDATA[Jerseys]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Ivory V-neck football jersey with navy side panels and subtle tonal crest print.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Barca_____8e1d421f.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[AFC Bournemouth Red & Black Jersey]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Red and black vertical striped football jersey with gold collar and cuff trim.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Red and black vertical striped football jersey with gold collar and cuff trim.]]></excerpt:encoded>
+    <wp:post_id>23</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>bournemouth-red-black-jersey</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>9</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="sportswear"><![CDATA[Sportswear]]></category>
+    <category domain="fas_category" nicename="jerseys"><![CDATA[Jerseys]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Red and black vertical striped football jersey with gold collar and cuff trim.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Umbro_Bournemouth_Home_Shirt_25_26_Juniors_-_JL___Red_Caviar_ab4cbcee.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Hibernian Teal & Black Training Shirt]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Turquoise and black textured-shoulder football training top.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Turquoise and black textured-shoulder football training top.]]></excerpt:encoded>
+    <wp:post_id>24</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>hibernian-teal-black-shirt</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>10</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="sportswear"><![CDATA[Sportswear]]></category>
+    <category domain="fas_category" nicename="jerseys"><![CDATA[Jerseys]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Turquoise and black textured-shoulder football training top.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Hibernian_Training_Shirt__l__e8acfcda.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[AWAYDAYS Collared Football Jersey]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Navy, crimson, and white collared retro soccer shirt with crest detailing.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Navy, crimson, and white collared retro soccer shirt with crest detailing.]]></excerpt:encoded>
+    <wp:post_id>25</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>awaydays-collared-jersey</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>11</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="sportswear"><![CDATA[Sportswear]]></category>
+    <category domain="fas_category" nicename="jerseys"><![CDATA[Jerseys]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Navy, crimson, and white collared retro soccer shirt with crest detailing.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[968977676123427724_56370b43.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Sky Blue & White Away Jersey]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Light blue football shirt with navy chevron and patterned white sleeves.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Light blue football shirt with navy chevron and patterned white sleeves.]]></excerpt:encoded>
+    <wp:post_id>26</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>sky-blue-white-away-jersey</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>12</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="sportswear"><![CDATA[Sportswear]]></category>
+    <category domain="fas_category" nicename="jerseys"><![CDATA[Jerseys]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Light blue football shirt with navy chevron and patterned white sleeves.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[2025_2026_Away_49941867.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Bayer Leverkusen Black & Red Jersey]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Black football jersey accented with a bold red vertical center stripe.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Black football jersey accented with a bold red vertical center stripe.]]></excerpt:encoded>
+    <wp:post_id>27</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>bayer-leverkusen-black-red-jersey</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>13</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="sportswear"><![CDATA[Sportswear]]></category>
+    <category domain="fas_category" nicename="jerseys"><![CDATA[Jerseys]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Black football jersey accented with a bold red vertical center stripe.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Camisetas__equipaciones_del_Bayer_Leverkusen_-_F_tbol_alem_n_en_Subside_Sports_42cd9be4.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Aston Villa Claret & Blue Jersey]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Deep claret striped home shirt paired with sky blue raglan sleeves.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Deep claret striped home shirt paired with sky blue raglan sleeves.]]></excerpt:encoded>
+    <wp:post_id>28</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>aston-villa-claret-blue-jersey</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>14</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="sportswear"><![CDATA[Sportswear]]></category>
+    <category domain="fas_category" nicename="jerseys"><![CDATA[Jerseys]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Deep claret striped home shirt paired with sky blue raglan sleeves.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Aston_Villa_21-22_Women_s_Signed_Home_Shirt__l__7e542eb1.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Black #15 Basketball Uniform Kit]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Matched black sleeveless #15 jersey and shorts trimmed in white.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Matched black sleeveless #15 jersey and shorts trimmed in white.]]></excerpt:encoded>
+    <wp:post_id>29</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>black-15-basketball-kit</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>15</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="sportswear"><![CDATA[Sportswear]]></category>
+    <category domain="fas_category" nicename="jerseys"><![CDATA[Jerseys]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Matched black sleeveless #15 jersey and shorts trimmed in white.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Basketball_uniform_a022d721.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Black & Red #00 Basketball Tank]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Sleeveless black basketball jersey with red-and-white ribbed trim and #00 print.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Sleeveless black basketball jersey with red-and-white ribbed trim and #00 print.]]></excerpt:encoded>
+    <wp:post_id>30</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>black-red-00-basketball-tank</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>16</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="sportswear"><![CDATA[Sportswear]]></category>
+    <category domain="fas_category" nicename="jerseys"><![CDATA[Jerseys]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Sleeveless black basketball jersey with red-and-white ribbed trim and #00 print.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Basketball_Tank_Black_00_Print_-_Size_L_30e32085.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Black & Grey #10 Football Kit]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Hex-patterned black, charcoal, white, and red jersey with matching #10 shorts.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Hex-patterned black, charcoal, white, and red jersey with matching #10 shorts.]]></excerpt:encoded>
+    <wp:post_id>31</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>black-grey-10-football-kit</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>17</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="sportswear"><![CDATA[Sportswear]]></category>
+    <category domain="fas_category" nicename="jerseys"><![CDATA[Jerseys]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Hex-patterned black, charcoal, white, and red jersey with matching #10 shorts.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[423408802488640490_eb25f9e5.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Pink & Gold #00 Basketball Jersey]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Mesh throwback basketball tank in pink finished with white and gold trim.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Mesh throwback basketball tank in pink finished with white and gold trim.]]></excerpt:encoded>
+    <wp:post_id>32</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>pink-gold-00-basketball-jersey</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>18</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="sportswear"><![CDATA[Sportswear]]></category>
+    <category domain="fas_category" nicename="jerseys"><![CDATA[Jerseys]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Mesh throwback basketball tank in pink finished with white and gold trim.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Custom_Pink_White-Gold_Authentic_Throwback_Basketball_Jersey_c6440ff5.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Brooklyn #26 Black Basketball Tank]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Sleeveless black mesh jersey with crisp white #26 print and striped collar.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Sleeveless black mesh jersey with crisp white #26 print and striped collar.]]></excerpt:encoded>
+    <wp:post_id>33</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>brooklyn-26-black-basketball-tank</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>19</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="sportswear"><![CDATA[Sportswear]]></category>
+    <category domain="fas_category" nicename="jerseys"><![CDATA[Jerseys]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Sleeveless black mesh jersey with crisp white #26 print and striped collar.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Camiseta_de_Basquete_Masculina_Brooklyn_Gr_fica_N_mero_26__Decote_Redondo_Sem_Mangas__Estilo_Minimalista__Adequado_para_Primavera_e_Ver_o_fd2ed3c3.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Seahawks #28 Neon Lime Football Kit]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Custom neon green and royal blue #28 American football jersey with matching padded pants.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Custom neon green and royal blue #28 American football jersey with matching padded pants.]]></excerpt:encoded>
+    <wp:post_id>34</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>seahawks-28-neon-football-kit</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>20</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="sportswear"><![CDATA[Sportswear]]></category>
+    <category domain="fas_category" nicename="jerseys"><![CDATA[Jerseys]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Custom neon green and royal blue #28 American football jersey with matching padded pants.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[WhatsApp_Image_2026-12-27_at_4.13.35_PM_c9ba3bf5.jpeg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[East Howard Jaguars Football Kit]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Sky blue mesh team jersey featuring Jaguars crest paired with black padded pants.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Sky blue mesh team jersey featuring Jaguars crest paired with black padded pants.]]></excerpt:encoded>
+    <wp:post_id>35</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>east-howard-jaguars-football-kit</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>21</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="sportswear"><![CDATA[Sportswear]]></category>
+    <category domain="fas_category" nicename="jerseys"><![CDATA[Jerseys]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Sky blue mesh team jersey featuring Jaguars crest paired with black padded pants.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[WhatsApp_Image_2026-12-27_at_4.13.34_PM_3f13b38a.jpeg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Teal Universoul 1989 Tracksuit Set]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Matching teal fleece graphic hoodie and joggers set with bold white 1989 flame prints.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Matching teal fleece graphic hoodie and joggers set with bold white 1989 flame prints.]]></excerpt:encoded>
+    <wp:post_id>36</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>teal-universoul-1989-tracksuit-set</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>22</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="sportswear"><![CDATA[Sportswear]]></category>
+    <category domain="fas_category" nicename="trousers"><![CDATA[Trousers]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Matching teal fleece graphic hoodie and joggers set with bold white 1989 flame prints.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[WhatsApp_Image_2026-12-27_at_4.13.33_PM_ae72b262.jpeg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Spartans #25 Blue & Black Football Kit]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Electric blue and black #25 American football jersey paired with striped padded pants.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Electric blue and black #25 American football jersey paired with striped padded pants.]]></excerpt:encoded>
+    <wp:post_id>37</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>spartans-25-blue-football-kit</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>23</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="sportswear"><![CDATA[Sportswear]]></category>
+    <category domain="fas_category" nicename="jerseys"><![CDATA[Jerseys]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Electric blue and black #25 American football jersey paired with striped padded pants.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[WhatsApp_Image_2026-12-27_at_4.13.31_PM_3830ecb0.jpeg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Cream Only Artists Graphic Tee]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Off-white athletic-cut crewneck T-shirt with blue paint-splatter statue graphic print.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Off-white athletic-cut crewneck T-shirt with blue paint-splatter statue graphic print.]]></excerpt:encoded>
+    <wp:post_id>38</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>cream-only-artists-graphic-tee</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>24</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="sportswear"><![CDATA[Sportswear]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Off-white athletic-cut crewneck T-shirt with blue paint-splatter statue graphic print.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[WhatsApp_Image_2026-12-27_at_4.13.32_PM_1aa7bc30.jpeg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Padded Gym Gloves]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Wrist-wrap support with anti-slip palm padding for heavy sets.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Wrist-wrap support with anti-slip palm padding for heavy sets.]]></excerpt:encoded>
+    <wp:post_id>39</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>gym-lifting-gloves</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>25</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="gymwear"><![CDATA[Gymwear]]></category>
+    <category domain="fas_category" nicename="gloves"><![CDATA[Gloves]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Wrist-wrap support with anti-slip palm padding for heavy sets.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[gym_gloves.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Tapered Training Trousers]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Flexible athletic fit with drawstring waist and cuffed ankles.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Flexible athletic fit with drawstring waist and cuffed ankles.]]></excerpt:encoded>
+    <wp:post_id>40</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>tapered-gym-trousers</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>26</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="gymwear"><![CDATA[Gymwear]]></category>
+    <category domain="fas_category" nicename="trousers"><![CDATA[Trousers]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Flexible athletic fit with drawstring waist and cuffed ankles.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[gym_trousers.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Performance Workout Shorts]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Breathable black training shorts with practical side pockets.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Breathable black training shorts with practical side pockets.]]></excerpt:encoded>
+    <wp:post_id>41</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>performance-gym-shorts</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>27</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="gymwear"><![CDATA[Gymwear]]></category>
+    <category domain="fas_category" nicename="shorts"><![CDATA[Shorts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Breathable black training shorts with practical side pockets.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[gym_shorts.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Athletic Training Shirt]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Structured mesh weave built to stay cool under intensity.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Structured mesh weave built to stay cool under intensity.]]></excerpt:encoded>
+    <wp:post_id>42</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>breathable-gym-shirt</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>28</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="gymwear"><![CDATA[Gymwear]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Structured mesh weave built to stay cool under intensity.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[gym_shirt.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Dumbbells & Jump Rope Set]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Matte hex dumbbells paired with tangle-free speed rope.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Matte hex dumbbells paired with tangle-free speed rope.]]></excerpt:encoded>
+    <wp:post_id>43</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>hex-dumbbell-rope-set</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>29</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="gymwear"><![CDATA[Gymwear]]></category>
+    <category domain="fas_category" nicename="gym-equipment"><![CDATA[Gym Equipment]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Matte hex dumbbells paired with tangle-free speed rope.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[gym_equipment.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Canvas Sports Duffel Bag]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Spacious matte-black carryall built for gym sessions and travel.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Spacious matte-black carryall built for gym sessions and travel.]]></excerpt:encoded>
+    <wp:post_id>44</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>black-sports-duffel</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>30</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="gymwear"><![CDATA[Gymwear]]></category>
+    <category domain="fas_category" nicename="sports-bags"><![CDATA[Sports Bags]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Spacious matte-black carryall built for gym sessions and travel.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[sports_bag.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Team Holdall Sports Bag]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Reinforced strap duffel with quick-access front pocket.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Reinforced strap duffel with quick-access front pocket.]]></excerpt:encoded>
+    <wp:post_id>45</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>crimson-trim-duffel</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>31</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="gymwear"><![CDATA[Gymwear]]></category>
+    <category domain="fas_category" nicename="sports-bags"><![CDATA[Sports Bags]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Reinforced strap duffel with quick-access front pocket.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[sports_bag_crimson.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Sleeveless Training Tank Pack]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Breathable athletic muscle tanks in sand, grey, maroon, and black.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Breathable athletic muscle tanks in sand, grey, maroon, and black.]]></excerpt:encoded>
+    <wp:post_id>46</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>sleeveless-training-tank-pack</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>32</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="gymwear"><![CDATA[Gymwear]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Breathable athletic muscle tanks in sand, grey, maroon, and black.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[ASRV___Training_Apparel__Activewear___Gym_Clothes_e1886018.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Quick-Dry Compression Base Layer]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Short-sleeve matte black compression top for gym and outdoor sessions.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Short-sleeve matte black compression top for gym and outdoor sessions.]]></excerpt:encoded>
+    <wp:post_id>47</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>quick-dry-compression-short</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>33</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="gymwear"><![CDATA[Gymwear]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Short-sleeve matte black compression top for gym and outdoor sessions.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Quick_drying_Men_s_Base_Layer_Top_Outdoor_Training__67f8f0f6.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[ASRV 2-in-1 Gym Shorts Pack]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Layered training shorts with liner in olive, black, grey, taupe, and sand.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Layered training shorts with liner in olive, black, grey, taupe, and sand.]]></excerpt:encoded>
+    <wp:post_id>48</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>asrv-2in1-gym-shorts-pack</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>34</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="gymwear"><![CDATA[Gymwear]]></category>
+    <category domain="fas_category" nicename="shorts"><![CDATA[Shorts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Layered training shorts with liner in olive, black, grey, taupe, and sand.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[ASRV___Training_Apparel__Activewear___Gym_Clothes__1__6d9384eb.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Navy & Grey Sleeveless Tank Duo]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Breathable athletic muscle tanks accented with lime collar stitching.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Breathable athletic muscle tanks accented with lime collar stitching.]]></excerpt:encoded>
+    <wp:post_id>49</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>navy-grey-sleeveless-tank-duo</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>35</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="gymwear"><![CDATA[Gymwear]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Breathable athletic muscle tanks accented with lime collar stitching.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[737534876463715549_50c68ff9.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Grey 2-in-1 Running Shorts]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Slate grey outer shell paired with black inner compression liner.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Slate grey outer shell paired with black inner compression liner.]]></excerpt:encoded>
+    <wp:post_id>50</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>grey-2in1-running-shorts</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>36</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="gymwear"><![CDATA[Gymwear]]></category>
+    <category domain="fas_category" nicename="shorts"><![CDATA[Shorts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Slate grey outer shell paired with black inner compression liner.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[1116611302515471935_db97e23f.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[UA Mesh Chevron Gym Singlet]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Black and charcoal dotted chevron sleeveless top with mesh side panels.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Black and charcoal dotted chevron sleeveless top with mesh side panels.]]></excerpt:encoded>
+    <wp:post_id>51</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>ua-mesh-chevron-gym-singlet</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>37</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="gymwear"><![CDATA[Gymwear]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Black and charcoal dotted chevron sleeveless top with mesh side panels.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[1142999580402809410_f3ea2cfc.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Olive Textured Muscle Tank]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Breathable waffle-knit sage olive gym tank with curved drop hem.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Breathable waffle-knit sage olive gym tank with curved drop hem.]]></excerpt:encoded>
+    <wp:post_id>52</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>olive-textured-muscle-tank</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>38</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="gymwear"><![CDATA[Gymwear]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Breathable waffle-knit sage olive gym tank with curved drop hem.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Regata_Sem_Mangas_M_sculo_Homem_Academia_Fitness__Camisa_de_Treino_Adequada_para_Levantamento_de_Peso__Lazer_ao_Ar_Livre__Caminhada__Basquete__Futebol__Esportes_de_Ver_o_f4c6690f.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Silver B-Core Training T-Shirt]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Moisture-wicking heather silver short-sleeve workout tee with raglan sleeves.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Moisture-wicking heather silver short-sleeve workout tee with raglan sleeves.]]></excerpt:encoded>
+    <wp:post_id>53</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>silver-bcore-training-tee</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>39</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="gymwear"><![CDATA[Gymwear]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Moisture-wicking heather silver short-sleeve workout tee with raglan sleeves.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Badger_4120_B-Core_Sport_Shoulders_T-Shirt_-_Silver___4XL_c32cec61.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Essential Gym T-Shirt 3-Pack]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Clean crewneck athletic tees in solid black, crisp white, and deep navy.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Clean crewneck athletic tees in solid black, crisp white, and deep navy.]]></excerpt:encoded>
+    <wp:post_id>54</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>essential-gym-tee-3pack</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>40</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="gymwear"><![CDATA[Gymwear]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Clean crewneck athletic tees in solid black, crisp white, and deep navy.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Kit_3_Camisetas_Masculinas_Polo_Wear_0b521081.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Essential Cotton Singlet 4-Pack]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Classic everyday gym vests in black, charcoal, heather grey, and white.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Classic everyday gym vests in black, charcoal, heather grey, and white.]]></excerpt:encoded>
+    <wp:post_id>55</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>essential-cotton-singlet-4pack</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>41</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="gymwear"><![CDATA[Gymwear]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Classic everyday gym vests in black, charcoal, heather grey, and white.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Singlet_7924a574.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[GYM TIME White Graphic Tee]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Crisp white crewneck workout T-shirt with bold black brush lettering.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Crisp white crewneck workout T-shirt with bold black brush lettering.]]></excerpt:encoded>
+    <wp:post_id>56</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>gym-time-white-graphic-tee</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>42</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="gymwear"><![CDATA[Gymwear]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Crisp white crewneck workout T-shirt with bold black brush lettering.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[GYM_TIME_Products_a97772f6.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[White Mesh Script Tank Top]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Breathable perforated white mesh vest accented with double-striped trim.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Breathable perforated white mesh vest accented with double-striped trim.]]></excerpt:encoded>
+    <wp:post_id>57</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>white-mesh-script-tank</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>43</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="gymwear"><![CDATA[Gymwear]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Breathable perforated white mesh vest accented with double-striped trim.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[1066156911761733755_cefdde8e.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[White & Blue Side-Panel Tee]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Lightweight white gym T-shirt with ventilated sky blue side panels.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Lightweight white gym T-shirt with ventilated sky blue side panels.]]></excerpt:encoded>
+    <wp:post_id>58</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>white-blue-panel-fitness-tee</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>44</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="gymwear"><![CDATA[Gymwear]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Lightweight white gym T-shirt with ventilated sky blue side panels.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Simple_White_Fitness_T_Shirt_for_Gym_382c031e.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Vital White Seamless Gym Tee]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Fitted crisp white performance tee with subtle micro-mesh chest ventilation.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Fitted crisp white performance tee with subtle micro-mesh chest ventilation.]]></excerpt:encoded>
+    <wp:post_id>59</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>vital-white-seamless-gym-tee</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>45</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="gymwear"><![CDATA[Gymwear]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Fitted crisp white performance tee with subtle micro-mesh chest ventilation.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Vital___SS_T-Shirt_d1766266.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Grey Varsity GYM Tank Top]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Soft heather grey cotton sleeveless gym vest with white varsity print.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Soft heather grey cotton sleeveless gym vest with white varsity print.]]></excerpt:encoded>
+    <wp:post_id>60</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>grey-varsity-gym-tank</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>46</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="gymwear"><![CDATA[Gymwear]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Soft heather grey cotton sleeveless gym vest with white varsity print.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Amazon_com__Gym_Shirt_Sporty_White_Print_Tank_Top__c3eac9e8.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Heavyweight Fleece Hoodie]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Relaxed drop-shoulder silhouette in soft brushed cotton.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Relaxed drop-shoulder silhouette in soft brushed cotton.]]></excerpt:encoded>
+    <wp:post_id>61</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>heather-grey-hoodie</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>47</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="hoodies"><![CDATA[Hoodies]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Relaxed drop-shoulder silhouette in soft brushed cotton.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[hoodie_grey.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Technical Zip Hoodie]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Structured jet-black zip layer built for everyday street style.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Structured jet-black zip layer built for everyday street style.]]></excerpt:encoded>
+    <wp:post_id>62</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>black-tech-zip-hoodie</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>48</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="hoodies"><![CDATA[Hoodies]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Structured jet-black zip layer built for everyday street style.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[hoodie_black.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Classic Casual Button Shirt]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Crisp everyday cotton shirt in versatile warm stone.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Crisp everyday cotton shirt in versatile warm stone.]]></excerpt:encoded>
+    <wp:post_id>63</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>stone-casual-shirt</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>49</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Crisp everyday cotton shirt in versatile warm stone.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[shirt_stone.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Essential Crewneck T-Shirt]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Clean heavyweight jersey tee tailored for daily wear.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Clean heavyweight jersey tee tailored for daily wear.]]></excerpt:encoded>
+    <wp:post_id>64</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>essential-black-tshirt</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>50</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Clean heavyweight jersey tee tailored for daily wear.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[tshirt_black.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Relaxed Fleece Shorts]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Soft everyday shorts with adjustable drawcord waistband.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Soft everyday shorts with adjustable drawcord waistband.]]></excerpt:encoded>
+    <wp:post_id>65</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>slate-fleece-shorts</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>51</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="shorts"><![CDATA[Shorts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Soft everyday shorts with adjustable drawcord waistband.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[0]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[shorts_slate.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Sleeveless Layering Tank Pack]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Relaxed sleeveless everyday tanks in sand, grey, maroon, and black.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Relaxed sleeveless everyday tanks in sand, grey, maroon, and black.]]></excerpt:encoded>
+    <wp:post_id>66</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>casual-sleeveless-tank-pack</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>52</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Relaxed sleeveless everyday tanks in sand, grey, maroon, and black.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[ASRV___Training_Apparel__Activewear___Gym_Clothes_e1886018.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Essential Cotton T-Shirt Pack]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Short-sleeve cotton tees in olive, grey, white, charcoal, and black.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Short-sleeve cotton tees in olive, grey, white, charcoal, and black.]]></excerpt:encoded>
+    <wp:post_id>67</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>cotton-crewneck-tee-pack</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>53</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Short-sleeve cotton tees in olive, grey, white, charcoal, and black.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[JACK___JONES_Mens_Noa_T-Shirt_Plus_Size_Short_Sleeve_Cotton_680d109a.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Parisian Navy & White Tracksuit]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Matched zip jacket and tapered pants in crisp white and deep navy.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Matched zip jacket and tapered pants in crisp white and deep navy.]]></excerpt:encoded>
+    <wp:post_id>68</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>parisian-navy-white-tracksuit</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>54</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="trousers"><![CDATA[Trousers]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Matched zip jacket and tapered pants in crisp white and deep navy.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[The_All-Occasion_Parisian_Casual_Sportswear_Set_-_Casual_Sport_Jackets_And_Sport_Pants__With_Geometric_Pattern_Designs__For_Fitness_And_Running____SHEIN_a604bcd0.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Black Knit Polo & Shorts Set]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Textured zip-collar black knit polo paired with matching relaxed shorts.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Textured zip-collar black knit polo paired with matching relaxed shorts.]]></excerpt:encoded>
+    <wp:post_id>69</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>black-knit-polo-shorts-set</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>55</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="shorts"><![CDATA[Shorts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Textured zip-collar black knit polo paired with matching relaxed shorts.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Men_s_Black_Knit_Co-Ord_Set___Premium_Summer_Polo___Shorts_Outfit_acf3420c.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Fleece Joggers 3-Color Pack]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Elastic-cuff cotton sweatpants in navy, light grey, and charcoal grey.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Elastic-cuff cotton sweatpants in navy, light grey, and charcoal grey.]]></excerpt:encoded>
+    <wp:post_id>70</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>fleece-joggers-3-pack</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>56</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="trousers"><![CDATA[Trousers]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Elastic-cuff cotton sweatpants in navy, light grey, and charcoal grey.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[null_-_Trousers_-_CLOTHING_-_Man_869990a4.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Cream Piped Wide-Leg Pants]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Relaxed ivory wide-leg lounge pants detailed with black curved piping.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Relaxed ivory wide-leg lounge pants detailed with black curved piping.]]></excerpt:encoded>
+    <wp:post_id>71</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>cream-piped-wide-trousers</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>57</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="trousers"><![CDATA[Trousers]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Relaxed ivory wide-leg lounge pants detailed with black curved piping.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Follow___Comment__Link__To_Get_Link_____Old_money__c707c03b.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Charcoal Boxy Pullover Hoodie]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Heavyweight drop-shoulder pullover hoodie with kangaroo pocket and clean no-drawstring hood.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Heavyweight drop-shoulder pullover hoodie with kangaroo pocket and clean no-drawstring hood.]]></excerpt:encoded>
+    <wp:post_id>72</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>charcoal-boxy-pullover-hoodie</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>58</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="hoodies"><![CDATA[Hoodies]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Heavyweight drop-shoulder pullover hoodie with kangaroo pocket and clean no-drawstring hood.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[953496552355319717_0a9e0b60.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Washed Black Zip-Up Hoodie]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Relaxed cropped full-zip fleece hoodie with faded charcoal finish and sleeve emblem.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Relaxed cropped full-zip fleece hoodie with faded charcoal finish and sleeve emblem.]]></excerpt:encoded>
+    <wp:post_id>73</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>washed-black-zip-up-hoodie</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>59</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="hoodies"><![CDATA[Hoodies]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Relaxed cropped full-zip fleece hoodie with faded charcoal finish and sleeve emblem.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[ig_verdant_usa_453c46aa.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Jet Black Oversized Hoodie]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Clean jet-black heavy fleece pullover hoodie with structured double-layer hood and front pocket.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Clean jet-black heavy fleece pullover hoodie with structured double-layer hood and front pocket.]]></excerpt:encoded>
+    <wp:post_id>74</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>jet-black-oversized-hoodie</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>60</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="hoodies"><![CDATA[Hoodies]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Clean jet-black heavy fleece pullover hoodie with structured double-layer hood and front pocket.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Jesus_cross_flower_oversized_hoodie_backprint_d28eb89f.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Classic Black Drawstring Hoodie]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Warm heavyweight black fleece hoodie featuring metal-tipped drawstrings and kangaroo pocket.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Warm heavyweight black fleece hoodie featuring metal-tipped drawstrings and kangaroo pocket.]]></excerpt:encoded>
+    <wp:post_id>75</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>classic-black-drawstring-hoodie</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>61</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="hoodies"><![CDATA[Hoodies]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Warm heavyweight black fleece hoodie featuring metal-tipped drawstrings and kangaroo pocket.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[CLASSIC_BLACK_WINTER_HOODIE___WARM_AND_HEAVY_FLEECE_UNISEX_FIT_6d1c1125.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Essential Black Zip Hoodie]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Clean everyday black full-zip fleece hoodie with brushed interior and split front pockets.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Clean everyday black full-zip fleece hoodie with brushed interior and split front pockets.]]></excerpt:encoded>
+    <wp:post_id>76</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>essential-black-zip-hoodie</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>62</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="hoodies"><![CDATA[Hoodies]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Clean everyday black full-zip fleece hoodie with brushed interior and split front pockets.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[446349013088858242_c1fa1e17.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Charcoal Grey Cross Zip Hoodie]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Oversized washed grey two-way zip hoodie with embroidered black cross chest emblem.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Oversized washed grey two-way zip hoodie with embroidered black cross chest emblem.]]></excerpt:encoded>
+    <wp:post_id>77</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>charcoal-grey-cross-zip-hoodie</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>63</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="hoodies"><![CDATA[Hoodies]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Oversized washed grey two-way zip hoodie with embroidered black cross chest emblem.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Cross_Oversized_Fleece_Zip-up_Hoodie__Khaki__a0c9e70f.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Washed Navy Graphic Pullover Hoodie]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Faded navy heavy cotton hoodie featuring minimal white chest print and relaxed boxy fit.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Faded navy heavy cotton hoodie featuring minimal white chest print and relaxed boxy fit.]]></excerpt:encoded>
+    <wp:post_id>78</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>washed-navy-graphic-hoodie</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>64</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="hoodies"><![CDATA[Hoodies]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Faded navy heavy cotton hoodie featuring minimal white chest print and relaxed boxy fit.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[ZETA_DIVISION_MARCH_2025_ITEMS_837f3f04.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Cream Star Graphic Hoodie]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Soft off-white oversized pullover hoodie with airbrushed blue and pink star chest artwork.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Soft off-white oversized pullover hoodie with airbrushed blue and pink star chest artwork.]]></excerpt:encoded>
+    <wp:post_id>79</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>cream-star-graphic-hoodie</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>65</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="hoodies"><![CDATA[Hoodies]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Soft off-white oversized pullover hoodie with airbrushed blue and pink star chest artwork.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Hoodie_Png_58061447.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Sand Beige Drawstring Hoodie]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Clean neutral sand fleece pullover hoodie with matching tipped drawstrings and kangaroo pocket.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Clean neutral sand fleece pullover hoodie with matching tipped drawstrings and kangaroo pocket.]]></excerpt:encoded>
+    <wp:post_id>80</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>sand-beige-drawstring-hoodie</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>66</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="hoodies"><![CDATA[Hoodies]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Clean neutral sand fleece pullover hoodie with matching tipped drawstrings and kangaroo pocket.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Hoods_b217a77d.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Royal Blue Los Angeles Hoodie]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Vintage-style royal blue fleece hoodie with distressed white Los Angeles collegiate print.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Vintage-style royal blue fleece hoodie with distressed white Los Angeles collegiate print.]]></excerpt:encoded>
+    <wp:post_id>81</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>royal-blue-los-angeles-hoodie</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>67</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="hoodies"><![CDATA[Hoodies]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Vintage-style royal blue fleece hoodie with distressed white Los Angeles collegiate print.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Los_Angeles_Hoodie___Vintage_LA_Sweatshirt___Retro_Unisex_Los_Angeles_Pullover___California_Gift_05ef4d5a.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Crisp White Pullover Hoodie]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Minimalist pure white drop-shoulder fleece hoodie with clean no-drawstring neckline.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Minimalist pure white drop-shoulder fleece hoodie with clean no-drawstring neckline.]]></excerpt:encoded>
+    <wp:post_id>82</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>crisp-white-pullover-hoodie</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>68</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="hoodies"><![CDATA[Hoodies]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Minimalist pure white drop-shoulder fleece hoodie with clean no-drawstring neckline.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Classic_Hoodie_-_White_-_M_3ef0924c.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Ivory Drawstring Fleece Hoodie]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Relaxed-fit ivory cream cotton hoodie finished with metal-tipped drawstrings and front pocket.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Relaxed-fit ivory cream cotton hoodie finished with metal-tipped drawstrings and front pocket.]]></excerpt:encoded>
+    <wp:post_id>83</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>ivory-drawstring-fleece-hoodie</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>69</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="hoodies"><![CDATA[Hoodies]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Relaxed-fit ivory cream cotton hoodie finished with metal-tipped drawstrings and front pocket.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Hoodies_for_Men___Drawstring_Hood__Kangaroo_Pocket__Ribbed_Hem___Relaxed_Fit_16397595.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Black SPOVA Graphic Hoodie]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Relaxed jet-black fleece pullover hoodie with tricolor chest wordmark and front pocket.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Relaxed jet-black fleece pullover hoodie with tricolor chest wordmark and front pocket.]]></excerpt:encoded>
+    <wp:post_id>84</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>black-spova-graphic-hoodie</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>70</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="hoodies"><![CDATA[Hoodies]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Relaxed jet-black fleece pullover hoodie with tricolor chest wordmark and front pocket.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[__Spova_x_Swank_Collab_Got_Me_Feeling_Some_Type__8e99964d.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Black Local Heroes Heart Hoodie]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Heavyweight black pullover hoodie featuring red heart Local Heroes graphic print.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Heavyweight black pullover hoodie featuring red heart Local Heroes graphic print.]]></excerpt:encoded>
+    <wp:post_id>85</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>black-local-heroes-heart-hoodie</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>71</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="hoodies"><![CDATA[Hoodies]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Heavyweight black pullover hoodie featuring red heart Local Heroes graphic print.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[BLUZA_I_HEART_LH_CZARNA_b371f92d.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Espresso Brown Boxy Hoodie]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Heavyweight vintage brown drop-shoulder pullover hoodie with structured hood and pocket.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Heavyweight vintage brown drop-shoulder pullover hoodie with structured hood and pocket.]]></excerpt:encoded>
+    <wp:post_id>86</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>espresso-brown-boxy-hoodie</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>72</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="hoodies"><![CDATA[Hoodies]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Heavyweight vintage brown drop-shoulder pullover hoodie with structured hood and pocket.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Calabasas_Crop_Hoodie___Heavyweight_-_Standard___Small___Vintage_Brown_df15cb14.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Slate Grey Triple-Star Hoodie]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Washed dark grey pullover hoodie detailed with tonal stitched three-star chest embroidery.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Washed dark grey pullover hoodie detailed with tonal stitched three-star chest embroidery.]]></excerpt:encoded>
+    <wp:post_id>87</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>slate-grey-triple-star-hoodie</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>73</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="hoodies"><![CDATA[Hoodies]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Washed dark grey pullover hoodie detailed with tonal stitched three-star chest embroidery.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[pinterest__sturzberg__________e69864aa.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Cream Textured Camp-Collar Shirt]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Breathable off-white short-sleeve button shirt with relaxed open camp collar.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Breathable off-white short-sleeve button shirt with relaxed open camp collar.]]></excerpt:encoded>
+    <wp:post_id>88</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>cream-textured-camp-collar-shirt</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>74</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Breathable off-white short-sleeve button shirt with relaxed open camp collar.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[CAMISA_ESTRUCTURA_1201d9bb.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Classic Navy Cotton Polo Shirt]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Clean everyday navy blue short-sleeve polo shirt with structured collar and placket.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Clean everyday navy blue short-sleeve polo shirt with structured collar and placket.]]></excerpt:encoded>
+    <wp:post_id>89</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>classic-navy-cotton-polo-shirt</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>75</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Clean everyday navy blue short-sleeve polo shirt with structured collar and placket.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[OLD_NAVY_e74d05f7.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[White & Black Layered Long-Sleeve Tee]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Streetwear boxy white tee layered over contrast black cuffed long sleeves.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Streetwear boxy white tee layered over contrast black cuffed long sleeves.]]></excerpt:encoded>
+    <wp:post_id>90</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>white-black-layered-long-sleeve-tee</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>76</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Streetwear boxy white tee layered over contrast black cuffed long sleeves.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Double_edge_tee_just_drop____streetwearindia__a6db4d40.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Washed Slate Blue Crewneck Tee]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Soft garment-dyed slate blue heavyweight cotton tee with vintage faded seams.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Soft garment-dyed slate blue heavyweight cotton tee with vintage faded seams.]]></excerpt:encoded>
+    <wp:post_id>91</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>washed-slate-blue-crewneck-tee</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>77</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Soft garment-dyed slate blue heavyweight cotton tee with vintage faded seams.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[1107604102133248112_75772a16.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Boxy Heavyweight Black T-Shirt]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Structured jet-black heavyweight cotton tee featuring thick ribbed crew neckline.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Structured jet-black heavyweight cotton tee featuring thick ribbed crew neckline.]]></excerpt:encoded>
+    <wp:post_id>92</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>boxy-heavyweight-black-tshirt</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>78</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Structured jet-black heavyweight cotton tee featuring thick ribbed crew neckline.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[812688695294713097_1a8efc9a.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Black & White Striped Long-Sleeve Tee]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Relaxed long-sleeve cotton tee in classic monochrome horizontal stripes.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Relaxed long-sleeve cotton tee in classic monochrome horizontal stripes.]]></excerpt:encoded>
+    <wp:post_id>93</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>black-white-striped-long-sleeve-tee</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>79</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Relaxed long-sleeve cotton tee in classic monochrome horizontal stripes.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[963840757723936082_8c560c9a.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Black Open-Collar Knit Polo]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Fine-knit matte black short-sleeve polo featuring clean buttonless open collar.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Fine-knit matte black short-sleeve polo featuring clean buttonless open collar.]]></excerpt:encoded>
+    <wp:post_id>94</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>black-open-collar-knit-polo</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>80</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Fine-knit matte black short-sleeve polo featuring clean buttonless open collar.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Black_Stendhal_Cashmere_Polo_Shirt___GABRIELA__e16da90a.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Relaxed Drop-Shoulder Black Tee]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Everyday soft cotton black T-shirt tailored with a relaxed drop-shoulder drape.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Everyday soft cotton black T-shirt tailored with a relaxed drop-shoulder drape.]]></excerpt:encoded>
+    <wp:post_id>95</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>relaxed-drop-shoulder-black-tee</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>81</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Everyday soft cotton black T-shirt tailored with a relaxed drop-shoulder drape.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[1071997517946175265_eb5d1cf9.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Espresso Brown Camp-Collar Shirt]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Minimalist dark brown short-sleeve button shirt with relaxed collar and contrast buttons.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Minimalist dark brown short-sleeve button shirt with relaxed collar and contrast buttons.]]></excerpt:encoded>
+    <wp:post_id>96</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>espresso-brown-camp-collar-shirt</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>82</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Minimalist dark brown short-sleeve button shirt with relaxed collar and contrast buttons.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[898679300660801551_7e814b26.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Grey Plaid Short-Sleeve Polo Shirt]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Lightweight woven grey and cream check pullover shirt with half-button placket.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Lightweight woven grey and cream check pullover shirt with half-button placket.]]></excerpt:encoded>
+    <wp:post_id>97</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>grey-plaid-short-sleeve-polo-shirt</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>83</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="shirts"><![CDATA[Shirts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Lightweight woven grey and cream check pullover shirt with half-button placket.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[__d6fd3fc3.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Washed Black Corduroy Shorts]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Soft pigment-washed charcoal corduroy shorts with elastic drawstring waist and side pockets.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Soft pigment-washed charcoal corduroy shorts with elastic drawstring waist and side pockets.]]></excerpt:encoded>
+    <wp:post_id>98</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>washed-black-corduroy-shorts</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>84</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="shorts"><![CDATA[Shorts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Soft pigment-washed charcoal corduroy shorts with elastic drawstring waist and side pockets.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Katin_Cord_Local_Short_-_Men_s_Black_Wash__S_5dfca275.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Espresso Brown Sweat Shorts]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Relaxed-fit dark brown fleece shorts finished with contrast cream drawstrings and pockets.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Relaxed-fit dark brown fleece shorts finished with contrast cream drawstrings and pockets.]]></excerpt:encoded>
+    <wp:post_id>99</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>espresso-brown-sweat-shorts</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>85</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="shorts"><![CDATA[Shorts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Relaxed-fit dark brown fleece shorts finished with contrast cream drawstrings and pockets.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Slash_Sweat_Half_Shorts__Brown__6318288b.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Black Split-Hem Sweat Shorts]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Loose matte black cotton sweat shorts featuring white flat drawstrings and curved hem.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Loose matte black cotton sweat shorts featuring white flat drawstrings and curved hem.]]></excerpt:encoded>
+    <wp:post_id>100</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>black-split-hem-sweat-shorts</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>86</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="shorts"><![CDATA[Shorts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Loose matte black cotton sweat shorts featuring white flat drawstrings and curved hem.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Men_s_Simple_Solid_Color_Casual_Sweat_Shorts__Loose_Sports_c7d228fa.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Khaki Stretch Chino Shorts]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Clean everyday sand-khaki tailored shorts with zip fly, belt loops, and stretch comfort.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Clean everyday sand-khaki tailored shorts with zip fly, belt loops, and stretch comfort.]]></excerpt:encoded>
+    <wp:post_id>101</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>khaki-stretch-chino-shorts</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>87</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="shorts"><![CDATA[Shorts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Clean everyday sand-khaki tailored shorts with zip fly, belt loops, and stretch comfort.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[O_Neill_Men_s_Jay_Stretch_18__Shorts_in_Khaki__Size_32__Elastane_24c27cc4.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Black White-Stripe Runner Shorts]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Lightweight black athletic shorts detailed with white side stripes and curved piped trim.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Lightweight black athletic shorts detailed with white side stripes and curved piped trim.]]></excerpt:encoded>
+    <wp:post_id>102</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>black-white-stripe-runner-shorts</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>88</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="shorts"><![CDATA[Shorts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Lightweight black athletic shorts detailed with white side stripes and curved piped trim.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[colourblocked_women_sport_shorts_b37f2711.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Charcoal Grey Wide Fleece Shorts]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Boxy wide-leg dark grey heavyweight fleece shorts with tonal drawstring waist.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Boxy wide-leg dark grey heavyweight fleece shorts with tonal drawstring waist.]]></excerpt:encoded>
+    <wp:post_id>103</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>charcoal-grey-wide-fleece-shorts</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>89</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="shorts"><![CDATA[Shorts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Boxy wide-leg dark grey heavyweight fleece shorts with tonal drawstring waist.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[Welldone_Pants_Board_Short_-_Gkrimind_Short_Grey_Unisex_S_a780061f.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Essential Black Drawstring Shorts]]></title>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[Minimalist everyday black cotton shorts featuring metal-tipped drawstrings and side pockets.]]></content:encoded>
+    <excerpt:encoded><![CDATA[Minimalist everyday black cotton shorts featuring metal-tipped drawstrings and side pockets.]]></excerpt:encoded>
+    <wp:post_id>104</wp:post_id>
+    <wp:post_date>2026-12-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2026-12-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>essential-black-drawstring-shorts</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>90</wp:menu_order>
+    <wp:post_type>fas_product</wp:post_type>
+    <category domain="fas_collection" nicename="casual"><![CDATA[Casual Garments]]></category>
+    <category domain="fas_category" nicename="shorts"><![CDATA[Shorts]]></category>
+    <wp:postmeta><wp:meta_key>_fas_subtitle</wp:meta_key><wp:meta_value><![CDATA[Minimalist everyday black cotton shorts featuring metal-tipped drawstrings and side pockets.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_featured</wp:meta_key><wp:meta_value><![CDATA[1]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key>_fas_image_file</wp:meta_key><wp:meta_value><![CDATA[1010847078908860189_19926788.jpg]]></wp:meta_value></wp:postmeta>
+  </item>
+</channel>
+</rss>

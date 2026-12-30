@@ -1,0 +1,6 @@
+{
+  "name": "First A Sports",
+  "description": "First A Sports — sportswear, gymwear, casual fashion wear, and athletic equipment. Order directly on WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
